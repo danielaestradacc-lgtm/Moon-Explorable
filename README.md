@@ -30,3 +30,42 @@ ESO. (n.d.). Violent origin. ESO Supernova. https://supernova.eso.org/exhibition
 
 Sharp, T. (2018, October 17). Saturn V Rockets & Apollo Spacecraft. Space. https://www.space.com/16698-apollo-spacecraft.html
 
+Diagram showing Earth, Moon phases, and the Sun. (n.d.). [Diagram]. In NASA. https://assets.science.nasa.gov/content/dam/science/psd/lunar-science/internal_resources/603/moon-phases-jpl.png
+
+Moon. (2026, October 14). Wikipedia. https://en.wikipedia.org/w/index.php?title=Moon&oldid=1380238087
+
+https://www.shutterstock.com/es/image-vector/2027-vietnamese-lunar-new-year-poster-4211116347?trackingId=7e5c719e-d1fa-4721-9ab6-e9afc5059c60&listId=searchResults&dd_referrer=
+
+u/Angery_Neeson52. (n.d.). End of Evangelion Background [Online forum post]. Reddit. https://www.reddit.com/r/evangelion/comments/9056un/end_of_evangelion_background
+
+https://www.vecteezy.com/photo/48612973-interstellar-space-exploration-spacecraft-orbiting-jupiters-moon-europa-capturing-its-icy-surface-and-potential-for-life
+
+Flory, C., & biblioteca, T. de de la la N. I. (2008, December 15). Egipto, jeroglífico de Horus. iStock. https://www.istockphoto.com/es/foto/egipto-jerogl%C3%ADfico-de-horus-gm137509622-8024477
+
+File:Artemis with torch - Museo Chiaramonti - Vatican Museums - DSC00957.jpg - Wikipedia. (2019, April 6). Wikipedia.Org. https://commons.wikimedia.org/wiki/File:Artemis_with_torch_-_Museo_Chiaramonti_-_Vatican_Museums_-_DSC00957.jpg
+
+https://co.pinterest.com/pin/296182112989264027/
+
+LeoEspina. (2023, March 17). Luna llena rosa sobre olas del mar Foto. Pixabay. https://pixabay.com/es/photos/mar-luna-atardecer-agua-oscuridad-7855153/
+
+Estruel, Á. R. (2026, October 4). Los iconos de Zelda: Majora’s Mask llegan con evento a Nintendo Switch Online. Nintendúo. https://nintenduo.com/iconos-majoras-mask-nintendo-switch-online/
+
+https://es.pinterest.com/pin/308567011968332090/
+
+https://es.wikipedia.org/wiki/Archivo:La_noche_estrellada1.jpg
+
+https://co.pinterest.com/pin/737323770238196504/
+
+Garcerán, D. M. (2018, July 16). Reseña de Assassination Classroom (Primer arco de la primera temporada). Estudio de Manga. https://estudiodemanga.wordpress.com/2018/07/16/resena-de-assassination-classroom-primer-arco-de-la-primera-temporada/
+
+Dodge, J. (2026, December 26). Sailor Moon’s Original ’90s Moon Stick Returns With New International Release Date. Yahoo Entertainment. https://www.cbr.com/sailor-moon-moon-stick-international-release-date/
+
+Astro (@astrowavess. (2026, September 13). Neon Genesis Evangelion es un anime que cuenta la historia de unos adolescentes que deben enfrentarse a seres misteriosos conocidos como Ángeles mientras utilizan enormes robots llamados Evas. Instagram. https://www.instagram.com/p/DdP7zYElo4G/
+
+León, F. M. (2022, October 19). La Luna se está alejando de la Tierra a 3,8 cm cada año. Meteored España. https://www.tiempo.com/ram/la-luna-se-esta-alejando-de-la-tierra-a-3-8-cm-cada-ano.html
+
+cscazorla. (2012, March 28). ¿Cómo se creó nuestra Luna? Xatakaciencia; Xataka Ciencia. https://www.xatakaciencia.com/astronomia/como-se-creo-nuestra-luna
+
+https://cl.pinterest.com/pin/929641548106584070/
+
+Labarbo. (2016, July 25). Luna llena en cielo negro foto. Pixabay. https://pixabay.com/es/photos/luna-noche-luna-llena-brillo-1535927/
