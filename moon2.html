@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="moon1.css">
+    <title>Moon History</title>
+</head>
+<body>
+    <div class="container">
+        <div id="tii" class="item" style="grid-area: box-0">
+            <h1>A little history about the moon</h1>
+        </div>
+        <div class="title" style="grid-area: box-1">
+            <h2 class="titl">Formation</h2>
+        </div>
+        <div class="item" style="grid-area: box-2">
+            <img id="formI" src="assets/form1.png">
+        </div>
+        <div id="box-3" class="item" style="grid-area: box-3">
+            <p id="parfor">A protoplanet smaller than Earth called Theia collided with that moment's earth. By that time, Earth didn't have any oceans nor life; it was just a hot ball of rock and metals.</p>
+        </div>
+        <div id="timel" class="item" style="grid-area: box-4">
+            <button id="per1" type="button" style="grid-area: tim-1">4.5 billion years ago</button>
+            <button id="per2" type="button" style="grid-area: tim-2">Giant Impact</button>
+            <button id="per3" type="button" style="grid-area: tim-3">Forming Disk</button>
+            <button id="per4" type="button" style="grid-area: tim-4">Moon Born</button>
+            <script>
+                const imfor = document.getElementById("formI");
+                const parfo = document.getElementById("parfor")
+                const form1 = document.getElementById("per1");
+                const form2 = document.getElementById("per2");
+                const form3 = document.getElementById("per3");
+                const form4 = document.getElementById("per4");
+
+                form1.addEventListener("click", ()=> {
+                    imfor.src = "assets/form1.png";
+                    parfo.innerHTML = "A protoplanet smaller than Earth called Theia collided with that moment's earth. By that time, Earth didn't have any oceans nor life; it was just a hot ball of rock and metals."
+                });
+                form2.addEventListener("click", ()=> {
+                    imfor.src = "assets/form2.png";
+                    parfo.innerHTML = "Theia struck earth with enough force to produce a big impact. Some of its parts vaporized and got thrown into space, while Theia merged into Earth."
+                });
+                form3.addEventListener("click", ()=> {
+                    imfor.src = "assets/form3.png";
+                    parfo.innerHTML = "The fragments that fell apart did not escape the earth’s gravity. They started forming a glowing disk of rock and dust around the earth that stretched thousands of kilometers."
+                });
+                form4.addEventListener("click", ()=> {
+                    imfor.src = "assets/form4.png";
+                    parfo.innerHTML = "A thousand years later, the disk started to join all together because of gravity. That ended up merging in a new celestial body, the Moon. At first it was very close to earth, but it's been moving away ever since."
+                });
+            </script>
+        </div>
+        <div class="title" style="grid-area: box-5">
+            <h2 class="titl">Did you know...</h2>
+        </div>
+        <div id="box-6" class="item" style="grid-area: box-6">
+            <button class="butu" id="astrona" type="button" style="grid-area: obj-1">
+                <img id="astron" src="assets/astron.png">
+            </button>
+            <button class="butu" id="apoll" type="button" style="grid-area: obj-2">
+                <img id="apollo" src="assets/apollo.png">
+            </button>
+            <button class="butu" id="car" type="button" style="grid-area: obj-3">
+                <img id="card" src="assets/card.jpeg">
+            </button>
+            <button class="butu" id="chi" type="button" style="grid-area: obj-4">
+                <img id="chia" src="assets/chia.png">
+            </button>
+        </div>
+        <div class="item" style="grid-area: box-8">
+            <p id="objetos">Click to know more about this objects</p>
+            <script>
+                const objj = document.getElementById("objetos");
+                const obb1 = document.getElementById("astrona");
+                const obb2 = document.getElementById("apoll");
+                const obb3 = document.getElementById("car");
+                const obb4 = document.getElementById("chi");
+
+                obb1.addEventListener("click", ()=> {
+                    objj.innerHTML = "Did you know that 12 people have walked on the Moon? The first ones who ever did that were Neil Armstrong and Buzz Aldrin for the Apollo 11. Since then, 5 other missions have brought American men to the moon. Recently NASA started the Artemis missions, which intend to get more men and the first women to the moon.";
+                });
+                obb2.addEventListener("click", ()=> {
+                    objj.innerHTML = "Why Apollo? The iconic name from the missions comes from the Greek god of the sun, light, and music. NASA thought it would be a perfect fit since the image of Apollo riding his chariot across the Sun alight with the journey of the moon in the sky.";
+                });
+                obb3.addEventListener("click", ()=> {
+                    objj.innerHTML = "Why did astronauts sign postcards? Before going out to space, Armstrong, Aldrin, and Collins signed thousands of cards and gave them to their families. If they didn’t come home, those signed cards could be sold and served as 'life insurance' for their families.";
+                });
+                obb4.addEventListener("click", ()=> {
+                    objj.innerHTML = "Do you know the word 'Chia'? In the music language Chibcha in Colombia, 'Chia' is the name of the moon. The moon wasn’t just a celestial body but also linked to water and agriculture. Many communities, like the Muisca, watched the moon to decide when to plant crops.";
+                });
+            </script>
+        </div>
+        <div class="title" style="grid-area: box-9">
+            <h2 class="titl">Some Apollo Misions</h2>
+        </div>
+        <div class="item" style="grid-area: box-10">
+            <img id="Cohete" src="assets/rockets.png">
+        </div>
+        <div id="botones" class="item" style="grid-area: box-11">
+            <button id="coh1" type="button" style="grid-area: bot-1">Saturn V</button>
+            <button id="coh2" type="button" style="grid-area: bot-2">Saturn MLV 5-1</button>
+            <button id="coh3" type="button" style="grid-area: bot-3">Saturn MLV 5-4SB</button>
+            <button id="coh4" type="button" style="grid-area: bot-4">Saturn MLV 5-23S</button>
+            <button id="coh5" type="button" style="grid-area: bot-5">Saturn MLV 5-25S</button>
+            <button id="coh6" type="button" style="grid-area: bot-6">Saturn MLV 5-25L</button>
+            <p id="choh" style="grid-area: bot-7">Choose a spacecraft to learn more</p>
+            <script>
+                const mensaje1 = document.getElementById("choh");
+                const inf1 = document.getElementById("coh1");
+                const inf2 = document.getElementById("coh2");
+                const inf3 = document.getElementById("coh3");
+                const inf4 = document.getElementById("coh4");
+                const inf5 = document.getElementById("coh5");
+                const inf6 = document.getElementById("coh6");
+
+                inf1.addEventListener("click", () => {
+                    mensaje1.innerHTML = "The only rocket that actually reached the Moon. 110.6 m tall, 13 crewed missions, and the one that carried Apollo 11 to the Moon.";
+                });
+                inf2.addEventListener("click", () => {
+                    mensaje1.innerHTML = "An upgraded version of the first stage (S-IC) with improved J-2 engines. It was never built — it was only used for planning future lunar missions.";
+                });
+                inf3.addEventListener("click", () => {
+                    mensaje1.innerHTML = "The first design that included strap-on boosters. It existed only on paper, but it was the starting point for improving the first stage.";
+                });
+                inf4.addEventListener("click", () => {
+                    mensaje1.innerHTML = "A concept with a nuclear upper stage (Nerva). It was supposed to produce a lot of power, but it remained only a design.";
+                });
+                inf5.addEventListener("click", () => {
+                    mensaje1.innerHTML = "The tallest rocket concept. It was planned to carry heavy payloads, but it never went beyond the design stage.";
+                });
+                inf6.addEventListener("click", () => {
+                    mensaje1.innerHTML = "The first liquid-booster concept: four liquid-fueled strap-on boosters. It was only a design, never built.";
+                });
+            </script>
+        </div>
+        <div class="gap" style="grid-area: gap-1">gap</div>
+        <div class="gap" style="grid-area: gap-2">gap</div>
+        <div class="gap" style="grid-area: gap-3">gap</div>
+        <div class="gap" style="grid-area: gap-4">gap</div>
+        <div class="item" style="grid-area: box-f">
+            <div id="ups">
+                <a id="cua" href="moon1.html">Back</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

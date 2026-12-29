@@ -1,0 +1,213 @@
+#controlMusica {
+    position: fixed;    
+    bottom: 20px;
+    right: 20px;
+    width: 70px;
+    height: 70px;
+    z-index: 9999;
+    padding: 12px 18px;
+    border: 3px solid #9a9a9a;
+    border-radius: 35px;
+    background: s#310d28;
+    color: rgb(12, 11, 11);
+    cursor: pointer;
+}   
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.gfg{
+  position:relative;
+  color: rgb(75, 120, 150);
+  left: 0%;
+  top: 0%;
+  transform: translate(0%, 0%);
+  background-color: rgba(41, 41, 41, 0);
+  text-align: center;
+  font-size: 16px;
+}
+
+.gfg-img{
+  width:100%;
+  height:100%;
+  display:block;
+}
+
+.text-container{
+  position: absolute;
+  transform: translate(32vw, -120vh);
+}
+
+.moon-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.moon {
+    width: 35%;
+    height: 35%;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.tezto{
+    color: #FFFF;
+    padding: 0px 15vw;
+}
+
+.tezto-img {
+    color: #ffffff;
+    flex: 1;
+    min-width: 0;
+    padding: 0px 12vw;
+}
+
+.collage {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: #343434;
+}
+
+.foto {
+    position: absolute;
+    width: 20%;
+    height: auto;
+    object-fit: cover;
+
+    border: 5px solid white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.foto1 {
+    top: 40px;
+    left: 10%;
+    z-index: 2;
+    transform: rotate(-105deg);
+}
+
+.foto2 {
+    top: 110px;
+    left: 26%;
+    z-index: 3;
+    transform: rotate(12deg);
+}
+
+.foto3 {
+    top: 20px;
+    left: 50%;
+    z-index: 4;
+    transform: rotate(-8deg);
+}
+
+.foto4 {
+    top: 200px;
+    left: 20%;
+    z-index: 5;
+    transform: rotate(20deg);
+}
+
+.foto5 {
+    top: 160px;
+    left: 52%;
+    z-index: 6;
+    transform: rotate(-12deg);
+}
+
+.foto6 {
+    top: 240px;
+    left: 40%;
+    z-index: 7;
+    transform: rotate(63deg);
+}
+
+.foto7 {
+    top: 310px;
+    left: 24%;
+    z-index: 8;
+    transform: rotate(-41deg);
+}
+
+.foto8 {
+    top: 290px;
+    left: 56%;
+    z-index: 13;
+    transform: rotate(108deg);
+}
+
+.foto9 {
+    position: absolute;
+    width: 20%;
+    height: auto;
+    z-index: 1;
+
+    border: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    top: 12px;
+    left: 32%;
+    transform: rotate(-12deg);
+}
+
+.foto10 {
+    top: 100px;
+    left:2%;
+    z-index: 10;
+    transform: rotate(2deg);
+}
+
+.foto11 {
+    top: 15px;
+    left:67%;
+    z-index: 11;
+    transform: rotate(18deg);
+}
+
+.foto12 {
+    top: 90px;
+    left:81%;
+    z-index: 12;
+    transform: rotate(-82deg);
+}
+
+.foto13 {
+    top: 220px;
+    left:70%;
+    z-index: 9;
+    transform: rotate(83deg);
+}
+
+.foto14 {
+    top: 370px;
+    left:40%;
+    z-index: 14;
+    transform: rotate(-3deg);
+}
+
+.foto15{
+    top: 170px;
+    left:66%;
+    z-index: 15;
+    transform:rotate(-32deg);
+}
+
+#dos {
+    background-color:#9a9a9a;
+    padding: 10px 10px;
+    border-radius: 5px;
+    color: black;
+}
+
+#tres {
+    background-color:#9a9a9a;
+    padding: 10px 10px;
+    border-radius: 5px;
+    color: black;
+}
+
+footer {
+    text-align: center;
+}
